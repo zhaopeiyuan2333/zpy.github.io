@@ -7,9 +7,6 @@ tags:
   - Dexterous Manipulation
   - Reinforcement Learning
   - Isaac Sim
-links:
-  - type: code
-    url: https://github.com/mqpnqp/simtoolreal_AR5_O30
 featured: true
 ---
 

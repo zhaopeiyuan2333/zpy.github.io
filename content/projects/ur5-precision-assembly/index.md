@@ -7,9 +7,6 @@ tags:
   - Force Control
   - Precision Assembly
   - End-Effector Design
-links:
-  - type: video
-    url: https://www.bilibili.com/video/BV1RzxNzHEH2
 featured: true
 ---
 
