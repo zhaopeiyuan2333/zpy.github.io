@@ -1,0 +1,131 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Peiyuan Zhao
+  given: Peiyuan
+  family: Zhao
+  alternate: '赵培源'
+  pronunciation: 'Zhào Péiyuán'
+  pronouns: he/him
+status:
+  icon: "🤖"
+role: M.Eng. Candidate in Control Engineering
+bio: |
+  Peiyuan Zhao is a Master's candidate in Control Engineering at Beijing Information Science and Technology University (BISTU), jointly trained at the State Key Laboratory of Intelligent Technology and Systems, Tsinghua University (Prof. Fuchun Sun's research group). His research focuses on Embodied AI, robotic perception and control, multimodal Vision-Language-Action (VLA) real-robot manipulation, Sim-to-Real transfer, and precision industrial assembly. He is the first author of an SCI-accepted journal article in *Industrial Robot* (CARG-Grasp) and has full-stack engineering experience across 10+ robotic platforms.
+
+affiliations:
+  - name: Beijing Information Science and Technology University (BISTU)
+    url: https://www.bistu.edu.cn/
+  - name: State Key Laboratory of Intelligent Technology and Systems, Tsinghua University
+    url: https://www.tsinghua.edu.cn/
+
+links:
+  - icon: at-symbol
+    url: mailto:zhaopeiyuan1129@163.com
+    label: E-mail Me
+  - icon: brands/github
+    url: https://github.com/zhaopeiyuan2333
+    label: GitHub
+  - icon: hero/video-camera
+    url: https://www.bilibili.com/video/BV1RzxNzHEH2
+    label: UR5 Robotics Tutorial (Bilibili)
+
+interests:
+  - Embodied AI & Multimodal VLA Policies
+  - Robotic Perception & 6-DoF Grasping
+  - Dexterous Manipulation & Sim-to-Real Transfer
+  - Industrial Precision Assembly & Safe Control
+
+education:
+  - degree: M.Eng. in Control Engineering
+    institution: Beijing Information Science and Technology University (Jointly trained at State Key Lab of Intelligent Technology and Systems, Tsinghua University)
+    start: 2024-08-01
+    end: 2027-06-30
+    summary: |
+      Advised by Prof. Fuchun Sun (Tsinghua University). Researching Embodied AI, multimodal Vision-Language-Action (VLA) policies (π0, π0.5, ACT, SmolVLA, GR00T), 6-DoF industrial grasping, dexterous Sim-to-Real manipulation, and precision 3C robotic assembly.
+  - degree: B.Eng. in Automation
+    institution: Qilu University of Technology (Shandong Academy of Sciences)
+    start: 2019-08-01
+    end: 2023-06-30
+    summary: |
+      Built a solid foundation in control theory, embedded mechatronics, machine vision, and robotics programming.
+
+experience:
+  - role: Embodied AI & VLA Research Student
+    org: State Key Laboratory of Intelligent Technology and Systems, Tsinghua University
+    start: 2024-09-01
+    summary: |
+      - Built the **Bevolution Embodied AI Platform**, unifying data collection, training, and real-robot deployment for ACT, SmolVLA, GR00T, π0, π0.5, and Kai0 across 5+ heterogeneous robotic arms with 90%+ long-horizon task success.
+      - Led end-to-end π0.5 policy deployment and ROS teleoperation on a self-developed wheeled dual-arm semi-humanoid robot for the **2nd World Humanoid Robot Games** (Office Printer Manipulation, 90%+ success rate).
+      - Reproduced **SimToolReal** and adapted it cross-embodiment to the AR5 arm + O30 dexterous hand (raising collision-free IK reachability from 48.7% to 92.8% and achieving emergent in-hand rotation at 40k RL steps).
+      - Developed quantized π0.5 deployment and adaptive safety threshold control on an ALOHA isomorphic dual-arm platform (90%+ block stacking success with 100 demos).
+  - role: Core Researcher — 3C Electronics Autonomous Dexterous Assembly
+    org: Beijing Natural Science Foundation – Xiaomi Innovation Joint Fund
+    start: 2024-09-01
+    summary: |
+      - Architected a 4-arm multi-station autonomous assembly cell (4x Han's Robot E05, RealSense RGB-D, custom vacuum/gripper/pusher end-effectors, PLC/conveyor).
+      - Designed the ROS2 multi-node station scheduler, wrapped the Han's E05 HRIF SDK, and deployed RealSense + YOLO/ONNX vision pipelines for smartphone loading/unloading, FPC cable snapping, front camera installation, and SIM card insertion.
+  - role: Summer Academic Exchange Student
+    org: Graduate School, Macau University of Science and Technology (MUST)
+    start: 2025-07-01
+    end: 2025-07-31
+    summary: |
+      Completed the graduate program on Intelligent Science and Technology Applications, broadening interdisciplinary and international research perspectives.
+
+skills:
+  - name: Embodied AI & Algorithms
+    items:
+      - label: VLA Policies (π0 / π0.5 / ACT / SmolVLA / GR00T)
+        level: 5
+      - label: 6-DoF Grasping & Robotic Vision
+        level: 5
+      - label: Reinforcement Learning & Sim-to-Real
+        level: 4
+      - label: ROS2 / Python / C++
+        level: 5
+  - name: Simulation & Robot Hardware
+    items:
+      - label: Isaac Sim / MuJoCo / Gazebo
+        level: 4
+      - label: Collaborative Arms (UR / RealMan / Dobot / Han's / Piper)
+        level: 5
+      - label: Dexterous Hands & Mobile Platforms (Galaxea / Unitree / DH / OYI)
+        level: 4
+      - label: End-Effector CAD & Force/Vision Integration
+        level: 4
+
+languages:
+  - name: Chinese
+    level: 5
+    label: Native
+  - name: English
+    level: 4
+    label: Professional Working
+
+awards:
+  - title: First Prize — "Qingchuang Beijing" 2025 Challenge Cup ("AI+" Track)
+    awarder: Capital College Students Extracurricular Academic Science & Technology Works Competition
+    date: "2025-06-01"
+    summary: Core team member for *"Connection Genie" — Compliant Instrument Connection System for Unmanned Laboratories*, tackling compliant peg-in-hole insertion control.
+    icon: hero/trophy
+  - title: Second Prize (North China Division) — 20th China Graduate Electronics Design Competition
+    awarder: GigaDevice Cup / China Graduate Electronics Design Competition
+    date: "2025-07-01"
+    summary: Lead team member for *Intelligent Compliant Connection Robot for High-Risk Unmanned Laboratories*, leading system integration and real-robot validation.
+    icon: hero/trophy
+  - title: Third Prize (Beijing Division) — China International College Students' Innovation Competition
+    awarder: Beijing Municipal Education Commission
+    date: "2025-08-01"
+    summary: Contributed mobile inspection and multi-source sensing for *Cleanroom Gas Detection and Source-Tracing Robot*.
+    icon: hero/trophy
+  - title: IITC Certified Large Language Model Data Engineer
+    awarder: Talent Exchange Center, Ministry of Industry and Information Technology (MIIT)
+    date: "2026-06-01"
+    summary: Passed the LLM Technology & Applications evaluation and inducted into the MIIT IITC Talent Registry.
+    icon: hero/academic-cap
+  - title: Graduate Academic Second-Class Scholarship
+    awarder: Beijing Information Science and Technology University
+    date: "2025-10-01"
+    summary: Awarded for academic excellence and research achievements during M.Eng. studies.
+    icon: hero/academic-cap
